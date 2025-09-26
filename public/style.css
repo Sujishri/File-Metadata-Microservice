@@ -1,0 +1,11 @@
+body {
+  font-family: system-ui, Roboto, Arial, sans-serif;
+  line-height: 1.4;
+  padding: 2rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+h1 { margin-top: 0; }
+form { margin: 1rem 0; }
+pre { background:#f6f8fa; padding:1rem; border-radius:6px; }
+button { padding: .4rem .8rem; }
